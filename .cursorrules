@@ -1,0 +1,52 @@
+# Cursor MCP 配置示例
+
+这个项目用于练习 Spec-Driven Development。
+
+## 配置 vibedev-specs MCP
+
+在 Cursor 中配置 MCP 服务器：
+
+1. 按 `Cmd+Shift+P` (Mac) 或 `Ctrl+Shift+P` (Windows/Linux)
+2. 搜索 "MCP: Open User Configuration"
+3. 添加以下配置：
+
+```json
+{
+  "mcpServers": {
+    "vibedev-specs": {
+      "command": "npx",
+      "args": ["vibedev-specs-mcp@0.1.4"]
+    }
+  }
+}
+```
+
+4. 重启 Cursor
+
+## 验证 MCP 配置
+
+配置完成后，你可以在聊天中直接使用 vibedev-specs MCP 工具。
+
+尝试输入：
+```
+使用 vibedev-specs 工具帮我细化这个需求：
+作为一个网站用户，我想要能够"点赞"我喜欢的产品。
+```
+
+MCP 工具会帮助你：
+- 细化需求规格
+- 设计 API 接口
+- 规划数据库结构
+- 生成测试用例
+- 提供实现建议
+
+## 开发原则
+
+在本项目开发中请遵循：
+
+1. ✅ **测试驱动开发（TDD）**：先写测试，再实现功能
+2. ✅ **使用真实数据**：不要使用模拟数据或假数据
+3. ✅ **保持架构一致**：遵循现有的项目结构
+4. ✅ **完整实现**：不要用临时方案或简化版
+5. ✅ **规格驱动**：使用 MCP 工具指导开发流程
+
