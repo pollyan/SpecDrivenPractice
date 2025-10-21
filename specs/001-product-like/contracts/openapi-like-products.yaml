@@ -1,0 +1,40 @@
+openapi: 3.0.0
+info:
+  title: Product Likes API (draft)
+  version: 0.1.0
+paths:
+  /api/products/{id}/like:
+    post:
+      summary: Like a product (toggle to liked)
+      parameters:
+        - in: path
+          name: id
+          schema:
+            type: integer
+          required: true
+      responses:
+        '200':
+          description: Liked state returned
+    delete:
+      summary: Unlike a product (toggle to unliked)
+      parameters:
+        - in: path
+          name: id
+          schema:
+            type: integer
+          required: true
+      responses:
+        '200':
+          description: Unliked state returned
+  /api/users/{id}/likes:
+    get:
+      summary: Get liked products for a user (server-side)
+      parameters:
+        - in: path
+          name: id
+          schema:
+            type: integer
+          required: true
+      responses:
+        '200':
+          description: Array of liked products
